@@ -1,0 +1,4 @@
+﻿setting,shared fingerprints,linked accounts,groups (2+ accounts),largest group (accounts),test fingerprints seen before (%),ring groups,ring hit rate (%),ring precision (%),frauds caught only by ring rule
+"A raw fingerprint, share<=30",10729,27831,5103,12559,22.780325135473113,178,0.014341876592370123,0.0,0
+"B stable fingerprint, share<=30",10210,34353,4135,20559,59.238224260108375,109,0.023621914387433142,17.857142857142858,5
+"C stable fingerprint, share<=10 (main)",9444,26010,4885,8006,59.238224260108375,138,0.04218198997755918,30.0,15
